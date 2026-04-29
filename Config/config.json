@@ -1,0 +1,10 @@
+{
+    "mysql": {
+        "host": "localhost",
+        "user": "user",
+        "password": "password",
+        "dbname": "ai_seller",
+        "port": "3306",
+        "encoding": "utf8mb4"
+    }
+}
